@@ -5,3 +5,8 @@ build/
 .flutter-plugins-dependencies
 .idea/
 .vscode/
+
+/flutter/
+/kantima/
+/*.zip
+/*.docx
